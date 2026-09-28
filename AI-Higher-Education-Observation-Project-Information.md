@@ -1,1 +1,1 @@
-Welcome to the ai-higher-education-observatory wiki! This project is an independent, non-sponsored research project of Christine J Antinori. It is not affiliated with any University, corporation, or government agency. 
+Welcome to the ai-higher-education-observatory wiki! This project is an independent, non-sponsored research project of Christine J Antinori. It is not affiliated with any University, corporation, or government agency. All data presented has been aggregated from prior published sources which are identified on the project's website. 
